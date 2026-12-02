@@ -1,7 +1,17 @@
 {
  "version": 1,
- "updated": "2026-11-23T22:31:05+00:00",
+ "updated": "2026-12-02T08:38:16+00:00",
  "digests": [
+  {
+   "id": "2026-12-02-weekly",
+   "kind": "weekly",
+   "title": "AI startup ideas — Weekly, 2026-11-23 to 2026-12-02",
+   "period_start": "2026-11-23T22:30:15+00:00",
+   "period_end": "2026-12-02T08:37:33+00:00",
+   "overview": "This period's ideas show AI agents starting to touch real money and real ledgers. New products let agents send payments or run a company's books, built on their own wallet or ledger rather than on top of existing tools. A second group scores outcomes: one tracks old predictions against what actually happened, another turns a physics simulation into a market. Around these sit thin control layers for fleets of agents, privacy-first and in-browser inference, and AI used to design or monitor physical systems such as chips, buildings and gut health.",
+   "idea_count": 15,
+   "hash": "adda7aff8fcfc4bf"
+  },
   {
    "id": "2026-11-23-weekly",
    "kind": "weekly",

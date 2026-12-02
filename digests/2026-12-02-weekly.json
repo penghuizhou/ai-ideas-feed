@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-02-weekly",
+ "kind": "weekly",
+ "title": "AI startup ideas — Weekly, 2026-11-23 to 2026-12-02",
+ "period_start": "2026-11-23T22:30:15+00:00",
+ "period_end": "2026-12-02T08:37:33+00:00",
+ "overview": "This period's ideas show AI agents starting to touch real money and real ledgers. New products let agents send payments or run a company's books, built on their own wallet or ledger rather than on top of existing tools. A second group scores outcomes: one tracks old predictions against what actually happened, another turns a physics simulation into a market. Around these sit thin control layers for fleets of agents, privacy-first and in-browser inference, and AI used to design or monitor physical systems such as chips, buildings and gut health.",
+ "themes": [
+  "Agents that move money and keep books",
+  "Scoring predictions and outcomes",
+  "AI for physical engineering and sensing",
+  "Control layers for agent fleets",
+  "Private, portable and sovereign compute"
+ ],
+ "ideas": [
+  {
+   "id": "yc:melso",
+   "theme": "Agents that move money and keep books",
+   "name": "Melso",
+   "url": "https://www.ycombinator.com/companies/melso",
+   "source": "yc",
+   "date": "2026-12-01",
+   "signal": "YC Winter 2027; Fintech, SaaS, AI",
+   "summary": "Self-driving accounting, tax and payroll. Melso is the accounting and tax firm that drives itself. We keep a company's books, run its payroll and file its taxes. AI agents do the bookkeeping and our own engines do the math. Two ways to use it. Hire it from Claude: add Melso and say \"invoice Acme for 4,000\" or \"what do I owe this quarter?\". Or build on it: one API puts accounting, tax and payroll inside your ERP, your vertical SaaS or your own agent, under your brand. Many AI accounting firms run agents on top of QuickBooks or NetSuite. We wrote what sits underneath: the ledger, the tax…",
+   "idea": "Melso is an accounting, tax and payroll firm where AI agents keep the books and its own engines do the math, offered through Claude or as an API.",
+   "why": "Most AI accounting firms run agents on top of QuickBooks or NetSuite, but Melso wrote its own ledger and tax engine underneath. That lets other software resell accounting under its own brand.",
+   "edges": [],
+   "edge_note": "Needs tax and payroll output that is correct enough to replace a human firm, plus distribution through ERP and vertical SaaS partners."
+  },
+  {
+   "id": "hn:50634426",
+   "theme": "Agents that move money and keep books",
+   "name": "Versine (YC F26) – MCP to send and receive money",
+   "url": "https://news.ycombinator.com/item?id=50634426",
+   "source": "hn",
+   "date": "2026-11-24",
+   "signal": "Launch HN, 112 pts, https://news.ycombinator.com/item?id=50634426",
+   "summary": "Versine (YC F26) – MCP to send and receive money. Hey HN, we’re Harshith, Param, and Vishnu and we're building Versine ( https://versine.com ). Versine lets you send and request money just by talking or texting with your AI (think Venmo with an MCP). We’re software engineers who have worked on distributed systems at Stripe, Databricks, and Amazon. Versine is an MCP that sits in front of a wallet with a balance. With it, your agent can do things like: - Send money to someone with your approval (via passkey in our app) - Send and request money to/from up to 100 people at once - Send money to…",
+   "idea": "Versine is an MCP server in front of a wallet that lets an AI agent send and request money, with each payment approved by passkey.",
+   "why": "It treats payments as a tool call for agents, including batch requests to up to 100 people. This points to agent-native rails rather than agents clicking through existing payment apps.",
+   "edges": [],
+   "edge_note": "Needs money-transmission compliance and fraud controls strong enough that users let agents start payments."
+  },
+  {
+   "id": "hn:50633531",
+   "theme": "Scoring predictions and outcomes",
+   "name": "Analysis of Hacker News predictions since 2008",
+   "url": "https://hnpredictions.com/",
+   "source": "hn",
+   "date": "2026-11-24",
+   "signal": "Show HN, 127 pts, https://news.ycombinator.com/item?id=50633531",
+   "summary": "Analysis of Hacker News predictions since 2008. I've always been curious about market and technology predictions so I made HN Predictions. I made it (prompted) in Antigravity using Gemini 4 Neon (High) orchestrator, and it took about 4 to 6 hours. Everything is hosted on Google Cloud and uses Vertex API and various Gemini models (still experimenting and comparing costs vs effectiveness) to analyze and summarize texts. I primarily have it look at dedicated \"prediction\" threads where people discuss what they think will happen next year or over the next decade. Then the app checks if they came…",
+   "idea": "HN Predictions uses Gemini models to pull predictions from Hacker News threads since 2008 and check whether they came true.",
+   "why": "It uses LLMs to grade old forecasts against outcomes at scale. The same method could build track records for any group of forecasters.",
+   "edges": [
+    "verification",
+    "solo-buildable"
+   ],
+   "edge_note": "Needs reliable extraction of what was predicted and a defensible rule for judging whether it came true."
+  },
+  {
+   "id": "hn:50667726",
+   "theme": "Scoring predictions and outcomes",
+   "name": "bouncemarket – a live prediction market game for a bouncing ball",
+   "url": "https://bouncemarket.minhanhday.com/",
+   "source": "hn",
+   "date": "2026-11-27",
+   "signal": "Show HN, 432 pts, https://news.ycombinator.com/item?id=50667726",
+   "summary": "bouncemarket – a live prediction market game for a bouncing ball. a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a…",
+   "idea": "bouncemarket is a live prediction market game where players trade on where a server-simulated ball will land, with AI traders supplying liquidity.",
+   "why": "Every drop is deterministic and can be replayed, so trading behavior can be studied against a known outcome. AI market makers step back once enough humans join.",
+   "edges": [
+    "pricing and risk",
+    "solo-buildable"
+   ],
+   "edge_note": "Needs a reason to come back beyond novelty, such as research use or a teaching use for market making."
+  },
+  {
+   "id": "yc:ergodex-ai",
+   "theme": "AI for physical engineering and sensing",
+   "name": "Ergodex AI",
+   "url": "https://www.ycombinator.com/companies/ergodex-ai",
+   "source": "yc",
+   "date": "2026-11-25",
+   "signal": "YC Fall 2026; Edge Computing Semiconductors, Hardware, Semiconductors",
+   "summary": "Full-stack AI-native Agentic chip design. Ergodex is a full-stack AI-native chip design company. We build environments that turn chip design tasks with measurable objectives into an implement → verify → score → optimize loop. Unlike traditional EDA, Ergodex can optimize not just the chip and the flow scripts, but also EDA algorithms used to design it. Our environments ship with FrontierEDA tools built for fast AI-driven iteration. We can achieve 100x faster Design Verification, and 50% faster convergence on PPA optimization.",
+   "idea": "Ergodex AI builds chip design environments where AI runs an implement, verify, score and optimize loop, and can rewrite the EDA algorithms themselves.",
+   "why": "Chip design is treated as a reinforcement-style environment with measurable objectives. The company claims 100x faster design verification and 50% faster PPA convergence.",
+   "edges": [
+    "verification"
+   ],
+   "edge_note": "Needs chip teams to trust AI-changed flows and algorithms on real tape-outs."
+  },
+  {
+   "id": "tc:3192916",
+   "theme": "AI for physical engineering and sensing",
+   "name": "This startup uses AI to predict building and bridge collapses from space",
+   "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "source": "techcrunch",
+   "date": "2026-11-30",
+   "signal": "TechCrunch",
+   "summary": "This startup uses AI to predict building and bridge collapses from space. Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+   "idea": "Caelus Space uses AI on satellite images to detect tiny structural shifts that may come before building and bridge collapses.",
+   "why": "It turns remote sensing into early warning for infrastructure without sensors on site.",
+   "edges": [],
+   "edge_note": "Needs proven lead time and few false alarms before owners, regulators or insurers will act on it."
+  },
+  {
+   "id": "tc:3193271",
+   "theme": "AI for physical engineering and sensing",
+   "name": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "source": "techcrunch",
+   "date": "2026-12-01",
+   "signal": "TechCrunch",
+   "summary": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome. The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+   "idea": "FoodMarble sells a connected breath-test device and app that uses AI to show how a user's gut responds to food, plus a clinical version.",
+   "why": "It pairs cheap at-home biosensing with AI interpretation and sells to both consumers and clinicians.",
+   "edges": [],
+   "edge_note": "Needs clinical credibility and repeat use after users learn their main food triggers."
+  },
+  {
+   "id": "hn:50715415",
+   "theme": "Control layers for agent fleets",
+   "name": "GoModel – an open-source AI gateway – LiteLLM alternative",
+   "url": "https://gomodel.enterpilot.io/",
+   "source": "hn",
+   "date": "2026-12-01",
+   "signal": "Show HN, 60 pts, https://news.ycombinator.com/item?id=50715415",
+   "summary": "GoModel – an open-source AI gateway – LiteLLM alternative. In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you…",
+   "idea": "GoModel is an open-source AI gateway that routes all model traffic so teams can track spend, set budgets and rate limits, and apply guardrails.",
+   "why": "It reports 145K+ docker pulls and some companies moving off LiteLLM. Governance of model traffic is becoming its own infrastructure layer.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs a paid enterprise layer before larger platforms make gateways a free feature."
+  },
+  {
+   "id": "hn:50699367",
+   "theme": "Control layers for agent fleets",
+   "name": "Symphony – sandboxed coding agents you manage like tickets",
+   "url": "https://symphony.stavros.io",
+   "source": "hn",
+   "date": "2026-11-30",
+   "signal": "Show HN, 44 pts, https://news.ycombinator.com/item?id=50699367",
+   "summary": "Symphony – sandboxed coding agents you manage like tickets.",
+   "idea": "Symphony runs coding agents in sandboxes and lets users manage them like tickets.",
+   "why": "It treats agents as workers in a queue rather than chat partners. This is a sign that the interface for multi-agent work is moving toward project management.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs safe sandboxing and a clear review step so merged agent work can be trusted."
+  },
+  {
+   "id": "hn:50713581",
+   "theme": "Control layers for agent fleets",
+   "name": "A GUI for polishing the text your coding agent writes",
+   "url": "https://draftmux.raine.dev/",
+   "source": "hn",
+   "date": "2026-12-01",
+   "signal": "Show HN, 205 pts, https://news.ycombinator.com/item?id=50713581",
+   "summary": "A GUI for polishing the text your coding agent writes.",
+   "idea": "A GUI for editing and polishing the text that coding agents write.",
+   "why": "It focuses on the human edit pass on agent output, a step most agent tools ignore.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs to fit into existing agent and git workflows so it is not one more window to manage."
+  },
+  {
+   "id": "hn:50680411",
+   "theme": "Control layers for agent fleets",
+   "name": "Pippin – Message your agents from any device",
+   "url": "https://pippin.chat",
+   "source": "hn",
+   "date": "2026-11-28",
+   "signal": "Show HN, 53 pts, https://news.ycombinator.com/item?id=50680411",
+   "summary": "Pippin – Message your agents from any device. Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if you have any issues or questions. Thanks, Chris",
+   "idea": "Pippin lets users message their running agents from a phone or tablet through an end-to-end encrypted room joined by QR code.",
+   "why": "Its protocol is something the agent reads itself, with no account needed. That is a light way to supervise long-running agents remotely.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs a business model and security guarantees strong enough for agents with access to real systems."
+  },
+  {
+   "id": "tc:3191989",
+   "theme": "Private, portable and sovereign compute",
+   "name": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+   "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+   "source": "techcrunch",
+   "date": "2026-11-24",
+   "signal": "TechCrunch",
+   "summary": "Maple raises $5.3M to build AI products that protect your data, even from itself. The startup’s encrypted AI architecture is designed to prevent even the company itself from accessing users’ private data.",
+   "idea": "Maple builds AI products on an encrypted architecture designed so that even the company cannot read users' private data.",
+   "why": "Privacy is built into the architecture rather than promised in a policy. This matters more as chat logs become assets that can be sold, as the Character.AI bankruptcy dispute shows.",
+   "edges": [],
+   "edge_note": "Needs model quality and speed close to mainstream assistants despite the encryption overhead."
+  },
+  {
+   "id": "hn:50673018",
+   "theme": "Private, portable and sovereign compute",
+   "name": "A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+   "url": "https://tesseracted.com/experiments-llm-os/",
+   "source": "hn",
+   "date": "2026-11-28",
+   "signal": "Show HN, 40 pts, https://news.ycombinator.com/item?id=50673018",
+   "summary": "A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab.",
+   "idea": "A 52 KB WebAssembly engine that runs the Qwen3.5-2B model inside a browser tab.",
+   "why": "A tiny runtime makes local, private inference something any web page can ship without servers.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs use cases where a small local model is good enough and avoiding server cost matters."
+  },
+  {
+   "id": "yc:clusy-inc",
+   "theme": "Private, portable and sovereign compute",
+   "name": "Clusy Inc.",
+   "url": "https://www.ycombinator.com/companies/clusy-inc",
+   "source": "yc",
+   "date": "2026-11-30",
+   "signal": "YC Winter 2027; AIOps, Infrastructure",
+   "summary": "Portable, stateful compute for AI training.",
+   "idea": "Clusy provides portable, stateful compute for AI training.",
+   "why": "It is a bet that training jobs should move freely between GPU providers. That fits a period of data center delays and tight capacity.",
+   "edges": [],
+   "edge_note": "Needs fast, reliable checkpoint and state migration across different clouds and hardware."
+  },
+  {
+   "id": "tc:3193407",
+   "theme": "Private, portable and sovereign compute",
+   "name": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "source": "techcrunch",
+   "date": "2026-12-01",
+   "signal": "TechCrunch",
+   "summary": "India leads Soket’s $27M round after VCs balked at its AI model ambitions. Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+   "idea": "Soket AI is an Indian company that raised $27M, led by India, to build its own large AI models, aiming for a trillion-parameter model in 2027.",
+   "why": "The state funded it after VCs balked. This signals that sovereign model building is moving toward government capital.",
+   "edges": [],
+   "edge_note": "Needs large, steady compute funding and a domestic customer base that prefers local models."
+  }
+ ],
+ "counts": {
+  "yc": 4,
+  "hn": 35,
+  "techcrunch": 12
+ },
+ "failed_sources": []
+}
