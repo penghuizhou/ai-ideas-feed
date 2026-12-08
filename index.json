@@ -1,7 +1,17 @@
 {
  "version": 1,
- "updated": "2026-12-02T08:38:16+00:00",
+ "updated": "2026-12-08T22:17:14+00:00",
  "digests": [
+  {
+   "id": "2026-12-08-weekly",
+   "kind": "weekly",
+   "title": "AI startup ideas — Weekly, 2026-12-02 to 2026-12-08",
+   "period_start": "2026-12-02T08:37:33+00:00",
+   "period_end": "2026-12-08T22:16:30+00:00",
+   "overview": "This week's ideas focus on rebuilding the web for AI agents. Some startups turn websites into callable actions, others try to get brands chosen by AI assistants, and one routes food orders through chatbots instead of marketplaces. The vibe-coding market is splitting: one app builder shut down and pointed its users to a rival, while others are adding ad tools to grow. A third group of ideas checks or measures output, from AI-text detection to GPU-based model checking and test-suite-matched rewrites. These suggest that verification matters more as agents write more code.",
+   "idea_count": 15,
+   "hash": "7f234662c066e3f5"
+  },
   {
    "id": "2026-12-02-weekly",
    "kind": "weekly",

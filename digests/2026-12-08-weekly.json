@@ -1,0 +1,254 @@
+{
+ "id": "2026-12-08-weekly",
+ "kind": "weekly",
+ "title": "AI startup ideas — Weekly, 2026-12-02 to 2026-12-08",
+ "period_start": "2026-12-02T08:37:33+00:00",
+ "period_end": "2026-12-08T22:16:30+00:00",
+ "overview": "This week's ideas focus on rebuilding the web for AI agents. Some startups turn websites into callable actions, others try to get brands chosen by AI assistants, and one routes food orders through chatbots instead of marketplaces. The vibe-coding market is splitting: one app builder shut down and pointed its users to a rival, while others are adding ad tools to grow. A third group of ideas checks or measures output, from AI-text detection to GPU-based model checking and test-suite-matched rewrites. These suggest that verification matters more as agents write more code.",
+ "themes": [
+  "The web rebuilt for agents",
+  "Vibe-coding shakeout",
+  "Verification and trust in AI output",
+  "Infrastructure for agentic development",
+  "AI in physical and creative design"
+ ],
+ "ideas": [
+  {
+   "id": "yc:agentweb",
+   "theme": "The web rebuilt for agents",
+   "name": "AgentWeb",
+   "url": "https://www.ycombinator.com/companies/agentweb",
+   "source": "yc",
+   "date": "2026-12-02",
+   "signal": "YC Winter 2027; Infrastructure, APIs",
+   "summary": "we build reliable web infrastructure for agents. AgentWeb is the action index for the web. We turn real websites into verified, callable actions that AI agents can run reliably, without the need for a browser. We are 300x cheaper and 40x faster than any computer use agent / harness and can do work on some of the heaviest bot protected sites in the world. About 80% of human work online happens in a browser, but less than 1% of the web has an API. Browser agents that click through visual interfaces are slow, brittle, and hard to verify, so agents fail at the tasks people actually need done.…",
+   "idea": "AgentWeb turns real websites into verified, callable actions that AI agents can run without a browser.",
+   "why": "It claims to be 300x cheaper and 40x faster than computer-use agents, including on heavily bot-protected sites. That is a bet that an index of web actions will beat agents that click through pages.",
+   "edges": [
+    "verification"
+   ],
+   "edge_note": "Needs to keep actions working as sites change and to stay on the right side of site owners."
+  },
+  {
+   "id": "tc:3194090",
+   "theme": "The web rebuilt for agents",
+   "name": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "source": "techcrunch",
+   "date": "2026-12-02",
+   "signal": "TechCrunch",
+   "summary": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents. Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+   "idea": "Ora is building tools to make the web ready for AI agents and works with Google, Anthropic, and OpenAI on agent research.",
+   "why": "It raised $75M at a $435M valuation six months after it was founded. That shows how much money is going to the layer between agents and websites.",
+   "edges": [],
+   "edge_note": "Needs to turn lab research partnerships into a product that site owners or agent builders pay for."
+  },
+  {
+   "id": "yc:mogura",
+   "theme": "The web rebuilt for agents",
+   "name": "Mogura",
+   "url": "https://www.ycombinator.com/companies/mogura",
+   "source": "yc",
+   "date": "2026-12-03",
+   "signal": "YC Fall 2026; B2B, Marketing",
+   "summary": "Get your product discovered and chosen by AI agents. Mogura is an answer engine optimization (AEO) company. More people now ask ChatGPT, Claude and Gemini what to buy, and the answer often leaves a brand out or gets it wrong. We measure what those assistants say about you, find out why, and fix it. We also run Mogura Labs, where we build Biz, an AI agent that runs small businesses on its own. It's how we learn what agents actually do when nobody is steering them.",
+   "idea": "Mogura measures what ChatGPT, Claude, and Gemini say about a brand, finds out why, and fixes answers that leave the brand out or get it wrong.",
+   "why": "As buying questions move to AI assistants, answer engine optimization is becoming a new marketing budget line. Mogura also runs an autonomous agent that runs small businesses, to learn how agents behave when nobody is steering them.",
+   "edges": [
+    "verification",
+    "solo-buildable"
+   ],
+   "edge_note": "Needs repeatable measurement across models and proof that its fixes change what assistants recommend."
+  },
+  {
+   "id": "tc:3196135",
+   "theme": "The web rebuilt for agents",
+   "name": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "techcrunch",
+   "date": "2026-12-08",
+   "signal": "TechCrunch",
+   "summary": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million. Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+   "idea": "Bites connects diners directly with restaurants through its own app and through AI assistants like ChatGPT, skipping DoorDash and Uber Eats.",
+   "why": "It treats AI assistants as a new sales channel that could get around the delivery marketplaces. A Grubhub co-founder is behind it, and it raised $6M.",
+   "edges": [],
+   "edge_note": "Needs restaurant supply and steady order volume from assistants before the marketplaces respond."
+  },
+  {
+   "id": "tc:3195787",
+   "theme": "Vibe-coding shakeout",
+   "name": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "techcrunch",
+   "date": "2026-12-06",
+   "signal": "TechCrunch",
+   "summary": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation. Anything is recommending that its app-building customers migrate to rival Replit.",
+   "idea": "Anything, an AI app builder once valued at $100M, is shutting down and telling its customers to move to Replit.",
+   "why": "A shutdown one year after a $100M valuation suggests vibe-coding tools are consolidating around a few winners and that the category is hard to defend.",
+   "edges": [],
+   "edge_note": "Shows that app builders need distribution or lock-in beyond the model they wrap."
+  },
+  {
+   "id": "tc:3194990",
+   "theme": "Vibe-coding shakeout",
+   "name": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "source": "techcrunch",
+   "date": "2026-12-03",
+   "signal": "TechCrunch",
+   "summary": "Vibe-coding startups look to advertising for growth, but spam risks loom. Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "idea": "Emergent and Replit are adding Google Ads to their AI coding platforms so users can get customers for the apps they build.",
+   "why": "Vibe-coding platforms are moving from building apps to helping those apps grow, which adds a revenue line tied to ad spend. It also brings a risk of spammy, low-quality apps.",
+   "edges": [],
+   "edge_note": "Needs quality controls so ad-driven growth does not flood the channel with spam apps."
+  },
+  {
+   "id": "hn:50802246",
+   "theme": "Vibe-coding shakeout",
+   "name": "Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "source": "hn",
+   "date": "2026-12-07",
+   "signal": "Show HN, 53 pts, https://news.ycombinator.com/item?id=50802246",
+   "summary": "Frostbyte – A lightweight Linear alternative for you and Claude Code. Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't…",
+   "idea": "Frostbyte is a lightweight Linear-style planning tool built for a developer working with Claude Code or Codex.",
+   "why": "It replaces plan files kept in the repo with a tracker built for the agent, which hints that project tools will be redesigned around coding agents as users.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs tight agent integration that general trackers cannot copy quickly."
+  },
+  {
+   "id": "tc:3195745",
+   "theme": "Verification and trust in AI output",
+   "name": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "techcrunch",
+   "date": "2026-12-06",
+   "signal": "TechCrunch",
+   "summary": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’. Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
+   "idea": "Pangram sells a detector that flags AI-written text.",
+   "why": "Its CEO says the tool should not be treated as infallible. This shows that AI detectors must report error rates and limits to stay trusted in high-stakes use.",
+   "edges": [
+    "verification"
+   ],
+   "edge_note": "Needs measured false-positive rates and a workflow where a human reviews flagged results."
+  },
+  {
+   "id": "hn:50730725",
+   "theme": "Verification and trust in AI output",
+   "name": "Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+   "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+   "source": "hn",
+   "date": "2026-12-02",
+   "signal": "Show HN, 110 pts, https://news.ycombinator.com/item?id=50730725",
+   "summary": "Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC.",
+   "idea": "Warpspec runs TLA+ model checking on a GPU and claims to be 4,600x faster than the standard TLC checker.",
+   "why": "Formal checks of system designs have been too slow for many teams. A large speedup could make them a routine way to check designs, including ones produced with AI help.",
+   "edges": [
+    "verification",
+    "solo-buildable"
+   ],
+   "edge_note": "Needs to show it is correct on real specs and to find paying users beyond formal-methods specialists."
+  },
+  {
+   "id": "hn:50762625",
+   "theme": "Verification and trust in AI output",
+   "name": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "source": "hn",
+   "date": "2026-12-04",
+   "signal": "Show HN, 351 pts, https://news.ycombinator.com/item?id=50762625",
+   "summary": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX. Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the…",
+   "idea": "Weavon is a drop-in Pandoc replacement written in Rust that matches 99.93% of Pandoc's baseline tests in a 9.3 MB binary and makes PDFs without TeX.",
+   "why": "It uses a large existing test suite as the spec for a full rewrite. That model of checked, drop-in replacement makes big ports measurable.",
+   "edges": [
+    "verification",
+    "solo-buildable"
+   ],
+   "edge_note": "Needs a business model, such as a hosted document-conversion API, on top of an open tool."
+  },
+  {
+   "id": "yc:jog",
+   "theme": "Infrastructure for agentic development",
+   "name": "Jog",
+   "url": "https://www.ycombinator.com/companies/jog",
+   "source": "yc",
+   "date": "2026-12-07",
+   "signal": "YC Winter 2027; B2B, Infrastructure",
+   "summary": "Jog is a faster, cheaper, and more reliable way to run CI. Jog is a faster, cheaper and more reliable way to run CI. Jog runs your GitHub Actions jobs for 80% less than GitHub, and 70% less than Blacksmith. Switching to Jog is a one-line change. Billed by the second. No subscription and no minimum spend. We have run the CI gamut with more than enough scar tissue to show for it (we spent $50K/month on CI before Jog). Agents are getting better and making the CI problem worse, so we built Jog to solve CI. We’re starting with CI runners that are faster and cheaper than existing solutions. But…",
+   "idea": "Jog runs GitHub Actions CI jobs with a one-line switch, billed by the second, and claims costs 80% below GitHub.",
+   "why": "It argues that coding agents create more CI load, so CI compute is becoming a larger and more price-sensitive cost.",
+   "edges": [],
+   "edge_note": "Needs lower compute costs than competitors and reliability that teams trust with every merge."
+  },
+  {
+   "id": "hn:50749041",
+   "theme": "Infrastructure for agentic development",
+   "name": "ArkType 3.0 – Set-theoretic precompiled TS validator",
+   "url": "https://arktype.io/docs/blog/3.0",
+   "source": "hn",
+   "date": "2026-12-03",
+   "signal": "Show HN, 52 pts, https://news.ycombinator.com/item?id=50749041",
+   "summary": "ArkType 3.0 – Set-theoretic precompiled TS validator. ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompilation process that fully leverages the capabilities of our set-theoretic type system to output JS that is 15x faster to validate, 21x smaller and 63x quicker to start than Zod 4. in our internal tests, agents have generally been successful in…",
+   "idea": "ArkType 3.0 adds an ahead-of-time compile step for TypeScript validators that it says makes them faster, smaller, and quicker to start than Zod 4.",
+   "why": "The author says agentic coding has changed the trade-offs, so build steps that humans avoided are now acceptable because agents handle the setup.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs agents to set up the compile step reliably so adoption costs nothing extra."
+  },
+  {
+   "id": "yc:protoflow-ai",
+   "theme": "AI in physical and creative design",
+   "name": "ProtoFlow AI",
+   "url": "https://www.ycombinator.com/companies/protoflow-ai",
+   "source": "yc",
+   "date": "2026-12-02",
+   "signal": "YC Winter 2027; Design Tools, Electronics, AI",
+   "summary": "AI Native PCB Design. From prompt to verifiable output. ProtoFlow is an AI-native PCB design tool that helps hardware engineers turn plain-English requirements into electronic designs. Engineers can work with AI and edit designs directly in the same workspace, from schematics and component selection through PCB layout and verification. We are starting with electronics and building toward a single engineering platform where CAD, electronics, firmware, and systems engineering work together.",
+   "idea": "ProtoFlow turns plain-English requirements into PCB designs, covering schematics, component choice, layout, and verification in one editable workspace.",
+   "why": "It brings prompt-to-design to electronics, where checking the output matters more than in software. It plans to grow into a single platform for CAD, firmware, and systems engineering.",
+   "edges": [
+    "verification"
+   ],
+   "edge_note": "Needs designs that pass engineering checks and trust from hardware engineers who rely on existing EDA tools."
+  },
+  {
+   "id": "hn:50735795",
+   "theme": "AI in physical and creative design",
+   "name": "Open-source guitar practice studio with stem extraction and NAM rigs",
+   "url": "https://guitarist.tools",
+   "source": "hn",
+   "date": "2026-12-02",
+   "signal": "Show HN, 190 pts, https://news.ycombinator.com/item?id=50735795",
+   "summary": "Open-source guitar practice studio with stem extraction and NAM rigs.",
+   "idea": "An open-source guitar practice studio that separates songs into stems and loads neural amp modeler (NAM) rigs.",
+   "why": "It puts stem extraction and neural amp modeling, which used to be separate tools, into one practice app.",
+   "edges": [
+    "solo-buildable"
+   ],
+   "edge_note": "Needs a paid layer, such as a hosted version or rig marketplace, on top of open-source code."
+  },
+  {
+   "id": "yc:nutation-research",
+   "theme": "AI in physical and creative design",
+   "name": "Nutation Research",
+   "url": "https://www.ycombinator.com/companies/nutation-research",
+   "source": "yc",
+   "date": "2026-12-02",
+   "signal": "YC Fall 2026; Deep Learning, Machine Learning, Robotics, AI",
+   "summary": "Embodied super-intelligence that learns and behaves like humans. RSI is nearing and if there isn't a fundamental paradigm shift our definition of intelligence will run away toward soulless, uncreative machines to which we will soon be subservient. Frontier labs are still obsessed with scaling simple models that are unable to produce the genuinely creative thoughts that are needed for long horizon scientific breakthroughs. As Ilya Sutskever notes, \"From 2012 to 2020, it was the age of research. From 2020 to 2025, it was the age of scaling... But now the scale is so big. Is the belief really…",
+   "idea": "Nutation Research is building embodied AI that learns and behaves like humans, as an alternative to scaling current models.",
+   "why": "It is a research bet against the scaling approach of frontier labs, aimed at the creative thinking needed for long-horizon scientific work.",
+   "edges": [],
+   "edge_note": "Needs a research result that shows its approach works before it builds a product."
+  }
+ ],
+ "counts": {
+  "yc": 6,
+  "hn": 23,
+  "techcrunch": 6
+ },
+ "failed_sources": []
+}
